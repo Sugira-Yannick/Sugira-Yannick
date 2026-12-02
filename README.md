@@ -18,6 +18,7 @@ sortie    rapports d'architecture, cours, QCM et outils interactifs en HTML
 | [Windows Server 2016 : réseau](https://github.com/Sugira-Yannick/MCSA-70-741-Windows-Server-2016) | DNS, DHCP, IPAM, routage, VPN, SDN | [lire](https://sugira-yannick.github.io/MCSA-70-741-Windows-Server-2016/) |
 | [Windows Server 2016 : identité](https://github.com/Sugira-Yannick/MCSA-70-742-Windows-Server-2016) | AD DS, GPO, AD CS, AD FS, synchronisation Azure AD | [lire](https://sugira-yannick.github.io/MCSA-70-742-Windows-Server-2016/) |
 | [Infrastructures réseaux sécurisées](https://github.com/Sugira-Yannick/Administrer-et-securiser-les-infrastructures-reseaux) | segmentation, filtrage, VPN, de la conception à l'exploitation | [lire](https://sugira-yannick.github.io/Administrer-et-securiser-les-infrastructures-reseaux/) |
+| [Administration systèmes et réseaux, version condensée](https://github.com/Sugira-Yannick/Cours-Admin-Systeme) | 17 modules Cisco : VLAN, inter-VLAN, STP, EtherChannel, DHCPv4/v6, FHRP, sécurité L2, WLAN, routage statique | [lire](https://sugira-yannick.github.io/Cours-Admin-Systeme/version-condense/) |
 | [Infrastructures systèmes sécurisées](https://github.com/Sugira-Yannick/Administrer-et-securiser-les-infrastructures-systemes) | administration et sécurisation Windows Server, GPO | [lire](https://sugira-yannick.github.io/Administrer-et-securiser-les-infrastructures-systemes/) |
 | [Azure hybride](https://github.com/Sugira-Yannick/Azure-Hybride) | VNet, peering, VM, connexion site à cloud | [lire](https://sugira-yannick.github.io/Azure-Hybride/) |
 | [SMSI / ISO 27001](https://github.com/Sugira-Yannick/Systemes-de-Management-de-la-Securite-d-Information) | gouvernance, analyse de risques, amélioration continue | [lire](https://sugira-yannick.github.io/Systemes-de-Management-de-la-Securite-d-Information/) |
@@ -34,9 +35,9 @@ sortie    rapports d'architecture, cours, QCM et outils interactifs en HTML
 | [Portail](https://github.com/Sugira-Yannick/Portail) | Point d'entrée vers tous les cours et projets |
 
 <details>
-<summary><b>Autres cours</b> (fondamentaux, administration, gestion de projet)</summary>
+<summary><b>Autres cours</b> (fondamentaux, gestion de projet)</summary>
 
-- [Systèmes d'exploitation](https://github.com/Sugira-Yannick/Systeme-Exploitation) · [Architecture matérielle](https://github.com/Sugira-Yannick/Architecture-Materielle-Ordinateur) · [Admin système](https://github.com/Sugira-Yannick/Cours-Admin-Systeme)
+- [Systèmes d'exploitation](https://github.com/Sugira-Yannick/Systeme-Exploitation) · [Architecture matérielle](https://github.com/Sugira-Yannick/Architecture-Materielle-Ordinateur)
 - [Gestion de projet](https://github.com/Sugira-Yannick/Gestion-Projet) · [Cycle en V](https://github.com/Sugira-Yannick/Methode-Cycle-V) · [Méthodes agiles](https://github.com/Sugira-Yannick/Methodes-Agiles)
 
 </details>
