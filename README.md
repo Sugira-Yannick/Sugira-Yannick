@@ -38,7 +38,7 @@ sortie    rapports d'architecture, cours, QCM et outils interactifs en HTML
 <summary><b>Autres cours</b> (fondamentaux, gestion de projet)</summary>
 
 - [Systèmes d'exploitation](https://github.com/Sugira-Yannick/Systeme-Exploitation) · [Architecture matérielle](https://github.com/Sugira-Yannick/Architecture-Materielle-Ordinateur)
-- [Gestion de projet](https://github.com/Sugira-Yannick/Gestion-Projet) · [Cycle en V](https://github.com/Sugira-Yannick/Methode-Cycle-V) · [Méthodes agiles](https://github.com/Sugira-Yannick/Methodes-Agiles)
+- [Gestion de projet](https://github.com/Sugira-Yannick/Gestion-Projet) · [Gestion budgétaire du SI](https://github.com/Sugira-Yannick/Methode-Cycle-V) · [Méthodes agiles](https://github.com/Sugira-Yannick/Methodes-Agiles)
 
 </details>
 
