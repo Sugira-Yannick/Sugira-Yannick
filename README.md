@@ -5,7 +5,7 @@
 ```console
 $ cat /etc/profil
 role      administrateur systèmes & réseaux (AIS)
-focus     infrastructures Windows / Linux, identité, réseau, supervision, cloud hybride
+focus     Windows / Linux, identité, réseau, supervision, cloud
 méthode   je monte le lab, je casse, je documente, je publie
 sortie    rapports d'architecture, cours, QCM et outils interactifs en HTML
 ```
