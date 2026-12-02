@@ -10,19 +10,19 @@ méthode   je monte le lab, je casse, je documente, je publie
 sortie    rapports d'architecture, cours, QCM et outils interactifs en HTML
 ```
 
-### Projets d'infrastructure
+### Modules d'apprentissage
 
-| Projet | Ce qui est déployé | Doc |
+| Module | Contenu | Cours |
 |---|---|---|
-| [Refonte du SI](https://github.com/Sugira-Yannick/REFONTE-ET-SECURISATION-DU-SYSTEME-D-INFORMATION) | Audit et refonte complète d'un SI d'entreprise, rapport direction | [lire](https://sugira-yannick.github.io/REFONTE-ET-SECURISATION-DU-SYSTEME-D-INFORMATION/) |
-| [Active Directory & services métiers](https://github.com/Sugira-Yannick/Infrastructure-Active-Directory-Services-Metiers) | AD DS, GPO, PKI, DNS, DHCP, haute disponibilité | [lire](https://sugira-yannick.github.io/Infrastructure-Active-Directory-Services-Metiers/) |
-| [Infrastructure Windows sécurisée](https://github.com/Sugira-Yannick/Deploiement-Infrastructure-Windows-Entreprise-Securise) | Domaine Windows durci, audit de l'AD | [lire](https://sugira-yannick.github.io/Deploiement-Infrastructure-Windows-Entreprise-Securise/) |
-| [Serveur Debian de production](https://github.com/Sugira-Yannick/Deploiement-Serveur-Debian-Production) | Debian 13, durcissement, audit Lynis | [lire](https://sugira-yannick.github.io/Deploiement-Serveur-Debian-Production/) |
-| [Messagerie d'entreprise](https://github.com/Sugira-Yannick/Plateforme-de-Messagerie-Entreprise) | Serveur mail, anti-spam, sécurisation | [lire](https://sugira-yannick.github.io/Plateforme-de-Messagerie-Entreprise/) |
-| [Bases de données centralisées](https://github.com/Sugira-Yannick/Plateforme-de-Base-de-Donnees-Centralisee) | SQL Server / MySQL, réplication, sauvegarde | [lire](https://sugira-yannick.github.io/Plateforme-de-Base-de-Donnees-Centralisee/) |
-| [Supervision centralisée](https://github.com/Sugira-Yannick/Plateforme-de-Supervision-Centralisee) | Métriques, alerting, tableaux de bord | [lire](https://sugira-yannick.github.io/Plateforme-de-Supervision-Centralisee/) |
-| [Kubernetes sur Azure](https://github.com/Sugira-Yannick/Deploiement-Kubernetes-sur-Azure) | AKS, services, ingress, CI/CD | [lire](https://sugira-yannick.github.io/Deploiement-Kubernetes-sur-Azure/) |
-| [Lab EVE-NG + ELK](https://github.com/Sugira-Yannick/Presentation-Eve-ng-ELK) | Émulation réseau, collecte et analyse de logs | [lire](https://sugira-yannick.github.io/Presentation-Eve-ng-ELK/) |
+| [Windows Server 2016 : fondamentaux](https://github.com/Sugira-Yannick/MCSA-70-740-Windows-Server-2016) | stockage, Hyper-V, clusters, conteneurs Windows | [lire](https://sugira-yannick.github.io/MCSA-70-740-Windows-Server-2016/) |
+| [Windows Server 2016 : réseau](https://github.com/Sugira-Yannick/MCSA-70-741-Windows-Server-2016) | DNS, DHCP, IPAM, routage, VPN, SDN | [lire](https://sugira-yannick.github.io/MCSA-70-741-Windows-Server-2016/) |
+| [Windows Server 2016 : identité](https://github.com/Sugira-Yannick/MCSA-70-742-Windows-Server-2016) | AD DS, GPO, AD CS, AD FS, synchronisation Azure AD | [lire](https://sugira-yannick.github.io/MCSA-70-742-Windows-Server-2016/) |
+| [Infrastructures réseaux sécurisées](https://github.com/Sugira-Yannick/Administrer-et-securiser-les-infrastructures-reseaux) | segmentation, filtrage, VPN, de la conception à l'exploitation | [lire](https://sugira-yannick.github.io/Administrer-et-securiser-les-infrastructures-reseaux/) |
+| [Infrastructures systèmes sécurisées](https://github.com/Sugira-Yannick/Administrer-et-securiser-les-infrastructures-systemes) | administration et sécurisation Windows Server, GPO | [lire](https://sugira-yannick.github.io/Administrer-et-securiser-les-infrastructures-systemes/) |
+| [Azure hybride](https://github.com/Sugira-Yannick/Azure-Hybride) | VNet, peering, VM, connexion site à cloud | [lire](https://sugira-yannick.github.io/Azure-Hybride/) |
+| [SMSI / ISO 27001](https://github.com/Sugira-Yannick/Systemes-de-Management-de-la-Securite-d-Information) | gouvernance, analyse de risques, amélioration continue | [lire](https://sugira-yannick.github.io/Systemes-de-Management-de-la-Securite-d-Information/) |
+| [Télémétrie et supervision](https://github.com/Sugira-Yannick/TELEMETRIE-SYSTEMIQUE-ET-SUPERVISION-D-INFRASTRUCTURE) | métriques, journaux, alerting | [lire](https://sugira-yannick.github.io/TELEMETRIE-SYSTEMIQUE-ET-SUPERVISION-D-INFRASTRUCTURE/) |
+| [Sécurité des écosystèmes BYOD](https://github.com/Sugira-Yannick/Administration-et-Securite-des-Ecosystemes-BYOD) | MDM, NAC, cloisonnement des terminaux personnels | [lire](https://sugira-yannick.github.io/Administration-et-Securite-des-Ecosystemes-BYOD/) |
 
 ### Outils et ressources
 
@@ -34,11 +34,8 @@ sortie    rapports d'architecture, cours, QCM et outils interactifs en HTML
 | [Portail](https://github.com/Sugira-Yannick/Portail) | Point d'entrée vers tous les cours et projets |
 
 <details>
-<summary><b>Cours et modules</b> (Windows Server, réseau, sécurité, gestion de projet)</summary>
+<summary><b>Autres cours</b> (fondamentaux, administration, gestion de projet)</summary>
 
-- [MCSA 70-740](https://github.com/Sugira-Yannick/MCSA-70-740-Windows-Server-2016) · [70-741](https://github.com/Sugira-Yannick/MCSA-70-741-Windows-Server-2016) · [70-742](https://github.com/Sugira-Yannick/MCSA-70-742-Windows-Server-2016)
-- [Infrastructures réseaux sécurisées](https://github.com/Sugira-Yannick/Administrer-et-securiser-les-infrastructures-reseaux) · [Infrastructures systèmes](https://github.com/Sugira-Yannick/Administrer-et-securiser-les-infrastructures-systemes) · [Azure hybride](https://github.com/Sugira-Yannick/Azure-Hybride)
-- [SMSI / ISO 27001](https://github.com/Sugira-Yannick/Systemes-de-Management-de-la-Securite-d-Information) · [BYOD](https://github.com/Sugira-Yannick/Administration-et-Securite-des-Ecosystemes-BYOD) · [Télémétrie et supervision](https://github.com/Sugira-Yannick/TELEMETRIE-SYSTEMIQUE-ET-SUPERVISION-D-INFRASTRUCTURE)
 - [Systèmes d'exploitation](https://github.com/Sugira-Yannick/Systeme-Exploitation) · [Architecture matérielle](https://github.com/Sugira-Yannick/Architecture-Materielle-Ordinateur) · [Admin système](https://github.com/Sugira-Yannick/Cours-Admin-Systeme)
 - [Gestion de projet](https://github.com/Sugira-Yannick/Gestion-Projet) · [Cycle en V](https://github.com/Sugira-Yannick/Methode-Cycle-V) · [Méthodes agiles](https://github.com/Sugira-Yannick/Methodes-Agiles)
 
